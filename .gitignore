@@ -1,0 +1,56 @@
+
+# Python / Backend
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+backend/app/models/*.task
+backend/app/models/*.tflite
+backend/.env
+*.jsonl
+
+# Data
+data/
+!data/.gitkeep
+
+# Environment variables
+.env
+.env.*
+!.env.example
+mobile/.env
+mobile/.env.local
+
+# Node / Expo
+node_modules/
+mobile/node_modules/
+.expo/
+mobile/.expo/
+dist/
+mobile/dist/
+web-build/
+mobile/web-build/
+
+# Build files
+build/
+android/.gradle/
+ios/Pods/
+
+# Certificates and keys
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Temporary files
+*.orig.*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
